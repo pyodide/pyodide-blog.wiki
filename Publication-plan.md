@@ -1,4 +1,4 @@
-- November 2021/11/4: Announcement for joining OSC
-- November 2021/11/11: Announce deprecation of the old CDN endpoint
-- November 2021/11/25: 0.19 release?
-- November 2021/12/1:
+- 2021/11/4: Announcement for joining OSC
+- 2021/11/11: Announce deprecation of the old CDN endpoint
+- 2021/11/25: 0.19 release?
+- 2021/12/1:
