@@ -1,4 +1,5 @@
 - 2021/11/16: Announcement for joining OSC
-- ~~2021/11/18: Announce deprecation of the old CDN endpoint~~
-- 2021/12/22: Canvas matplotlib renderer
-- 2021/12/29: 0.19 release?
+- 2021/12/21: post about function pointer casts *(needs to happen before the release)*
+- 2021/12/30: Final 0.19 release announcement (assuming alpha release is made this week)
+- 2022/01/5: React post
+- 2021/01/12: Canvas matplotlib renderer
