@@ -1,5 +1,5 @@
 - 2021/11/16: Announcement for joining OSC
 - 2021/12/21: post about function pointer casts *(needs to happen before the release)*
-- 2021/12/30: Final 0.19 release announcement (assuming alpha release is made the week of 12/20)
-- 2022/01/5: React post
-- 2021/01/12: Canvas matplotlib renderer
+- 2022/01/10: Final 0.19 release announcement (assuming alpha release is made the week of 12/20)
+- 2022/01/18: React post
+- 2021/01/25: Canvas matplotlib renderer
